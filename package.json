@@ -11,7 +11,7 @@
   "dependencies": {
     "@react-navigation/native": "^7.5.2",
     "@react-navigation/stack": "^7.12.3",
-    "expo": "~59.0.1",
+    "expo": "~59.0.3",
     "expo-status-bar": "~59.0.0",
     "react": "19.3.0",
     "react-native": "0.89.0",
